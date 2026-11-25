@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/Degan-Studio/degan-ide-studio/releases/download/1.121.05857/DeganStudio-darwin-x64-1.121.05857.zip",
-  "name": "1.121.05857",
-  "version": "42a11fdbb743a606588f398bd966b07910ee30e1",
-  "productVersion": "1.121.5857.0",
-  "hash": "7cc5e6501a199948afbfbc7e81f71d66389edd55",
-  "timestamp": "1788230581215",
-  "sha256hash": "20e15eb72a4d1fad8fadcfe0efda629ffad38b1764a8afed093e961363cdcca5"
+  "url": "https://github.com/Degan-Studio/degan-ide-studio/releases/download/1.121.07904/DeganStudio-darwin-x64-1.121.07904.zip",
+  "name": "1.121.07904",
+  "version": "d184b18432576c40821f9a1cd189b67048d3d528",
+  "productVersion": "1.121.7904.0",
+  "hash": "33344ed9d596bfca2effbd4fcfa00d1e3b3d6572",
+  "timestamp": "1795598464099",
+  "sha256hash": "141e4a68e5731008d6a8f5756ca95477c30eb3d5ba17a7d1b414e0d7fea0d1a6"
 }
