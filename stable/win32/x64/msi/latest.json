@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/Degan-Studio/degan-ide-studio/releases/download/1.121.05856/DeganStudio-x64-1.121.05856.msi",
-  "name": "1.121.05856",
-  "version": "592e78dd4e4341b1190417f0cc1041945b9910b9",
-  "productVersion": "1.121.5856.0",
-  "hash": "4dd80015c486554e3109ed8901147fc384f6a072",
-  "timestamp": "1788228965663",
-  "sha256hash": "3374783e65b8ffd6c422cb6d136779882a636c764cde7d7c1679319285723a04"
+  "url": "https://github.com/Degan-Studio/degan-ide-studio/releases/download/1.121.08773/DeganStudio-x64-1.121.08773.msi",
+  "name": "1.121.08773",
+  "version": "395ad9893efb3ed0e0da7ab4ffb2be2714fc0c7d",
+  "productVersion": "1.121.8773.0",
+  "hash": "4fbf290adde1309e95bcdf89810052a5108262b9",
+  "timestamp": "1798730525241",
+  "sha256hash": "594ccd0945b0ccfaeeca26358674b9f267a6380924a676314feda654187ebfd6"
 }
