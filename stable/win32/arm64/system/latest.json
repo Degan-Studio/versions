@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/Degan-Studio/degan-ide-studio/releases/download/1.121.05856/DeganStudioSetup-arm64-1.121.05856.exe",
-  "name": "1.121.05856",
-  "version": "592e78dd4e4341b1190417f0cc1041945b9910b9",
-  "productVersion": "1.121.5856.0",
-  "hash": "403dbc0ed60381672e4ad3544b9e1e4e4eb0fbab",
-  "timestamp": "1788227262445",
-  "sha256hash": "25465f014f2390989b54243d4841d2f43ceaafecce756aa3efd2b08db0f4ebd4"
+  "url": "https://github.com/Degan-Studio/degan-ide-studio/releases/download/1.121.08773/DeganStudioSetup-arm64-1.121.08773.exe",
+  "name": "1.121.08773",
+  "version": "395ad9893efb3ed0e0da7ab4ffb2be2714fc0c7d",
+  "productVersion": "1.121.8773.0",
+  "hash": "69cb42922f658110c8734c7874aac7e5f8eabe16",
+  "timestamp": "1798729028820",
+  "sha256hash": "620a343dc249aea12b168d80801dc3cef0108467a58c9f8b8aaba83598d04bb1"
 }
